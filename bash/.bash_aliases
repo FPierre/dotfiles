@@ -1,5 +1,4 @@
 # SSH
-alias msi='ssh pierre@88.190.46.158'
 
 # GIT
 alias gs='git status'
