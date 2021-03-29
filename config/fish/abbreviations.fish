@@ -4,7 +4,6 @@ abbr -a gti git
 abbr -a dockerc docker-compose
 
 
-
 abbr -a rabbitmq-up 'docker-compose -f ~/Workspace/infra/infra-docker-compose/datasources.yml up -d rabbitmq'
 abbr -a rabbitmq-down 'docker-compose -f ~/Workspace/infra/infra-docker-compose/datasources.yml stop rabbitmq'
 
