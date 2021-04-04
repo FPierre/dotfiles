@@ -16,7 +16,20 @@ Copy Zettler:
 
 Copy SSH keys:
 
-Copy GPG key:
+[Copy GPG key](https://serverfault.com/a/1040984):
+
+(Copy your passphrase)
+
+```sh
+gpg --list-secret-keys
+```
+
+```sh
+gpg --export --armor "<your-key-id>" > gpg.pub.asc
+gpg --export-secret-keys --armor "<your-key-id>" > gpg.priv.asc
+gpg --export-secret-subkeys --armor "<your-key-id>" > gpg.sub_priv.asc
+gpg --export-ownertrust > ownertrust.txt
+```
 
 * VSCode unsaved tab
 * Fish `fisher ls`
