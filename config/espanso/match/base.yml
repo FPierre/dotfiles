@@ -8,8 +8,6 @@
 # Matches are substitution rules: when you type the "trigger" string
 # it gets replaced by the "replace" string.
 
-toggle_key: OFF
-
 # Matches are the substitution rules, when you type the "trigger" string
 # it gets replaced by the "replace" string.
 matches:
@@ -20,7 +18,7 @@ matches:
   - triggers: [":warning", ":danger"]
     replace: "⚠️"
   - trigger: ":check"
-    replace: "✔️"
+    replace: "✅"
   - trigger: ":brain"
     replace: "🧠"
   - trigger: ":fire"
@@ -37,8 +35,6 @@ matches:
     replace: "👍"
   - triggers: [":-1"]
     replace: "👎"
-  - trigger: ":check"
-    replace: "✅"
   - trigger: ":cross"
     replace: "❌"
   - trigger: ":fr"
