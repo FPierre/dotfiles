@@ -27,6 +27,8 @@ matches:
     replace: "🤔"
   - trigger: ":rocket"
     replace: "🚀"
+  - trigger: ":hammer"
+    replace: "⚒️"
   - trigger: ":infinite"
     replace: "∞"
   - triggers: [":light", ":event"]
