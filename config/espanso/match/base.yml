@@ -1,16 +1,11 @@
 # espanso match file
-
 # For a complete introduction, visit the official docs at: https://espanso.org/docs/
-
-# You can use this file to define the base matches (aka snippets)
-# that will be available in every application when using espanso.
-
-# Matches are substitution rules: when you type the "trigger" string
-# it gets replaced by the "replace" string.
-
-# Matches are the substitution rules, when you type the "trigger" string
-# it gets replaced by the "replace" string.
 matches:
+  #
+
+  #
+  #
+  #
   - trigger: ":12ft"
     replace: "https://12ft.io/"
   - triggers: [":changelog", ":release"]
@@ -19,15 +14,37 @@ matches:
     replace: "⚠️"
   - trigger: ":check"
     replace: "✅"
+  - trigger: ":star"
+    replace: "⭐"
   - trigger: ":brain"
     replace: "🧠"
+  - triggers: [":death", ":skull"]
+    replace: "💀"
+  - trigger: ":hourglass"
+    replace: "⏳"
   - trigger: ":fire"
     replace: "🔥"
   - trigger: ":thinking"
     replace: "🤔"
   - trigger: ":rocket"
     replace: "🚀"
-  - trigger: ":hammer"
+  - trigger: ":bug"
+    replace: "🐞"
+  - trigger: ":idea"
+    replace: "💡"
+  - trigger: ":stop"
+    replace: "🚫"
+  - trigger: ":lock"
+    replace: "🔒"
+  - trigger: ":ruler"
+    replace: "📏"
+  - trigger: ":sparkles"
+    replace: "✨"
+  - trigger: ":boom"
+    replace: "💥"
+  - triggers: [":wip", ":construction"]
+    replace: "🚧"
+  - triggers: [":hammer", ":tool"]
     replace: "⚒️"
   - trigger: ":infinite"
     replace: "∞"
