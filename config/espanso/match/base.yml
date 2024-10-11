@@ -1,8 +1,7 @@
 # espanso match file
 # For a complete introduction, visit the official docs at: https://espanso.org/docs/
 matches:
-  #
-
+  # -- Organization --
   #
   #
   #
@@ -16,6 +15,8 @@ matches:
     replace: "✅"
   - trigger: ":star"
     replace: "⭐"
+  - trigger: ":clock"
+    replace: "🕒"
   - trigger: ":brain"
     replace: "🧠"
   - triggers: [":death", ":skull"]
@@ -28,18 +29,12 @@ matches:
     replace: "🤔"
   - trigger: ":rocket"
     replace: "🚀"
-  - trigger: ":bug"
-    replace: "🐞"
   - trigger: ":idea"
     replace: "💡"
   - trigger: ":stop"
     replace: "🚫"
   - trigger: ":lock"
     replace: "🔒"
-  - trigger: ":ruler"
-    replace: "📏"
-  - trigger: ":sparkles"
-    replace: "✨"
   - trigger: ":boom"
     replace: "💥"
   - triggers: [":wip", ":construction"]

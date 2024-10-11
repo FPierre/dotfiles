@@ -20,6 +20,8 @@ starship init fish | source
 # Found with: yarn global bin
 set -gx PATH $PATH:/home/pierre/.yarn/bin
 
+# Zed
+
 abbr -a exti exit
 abbr -a gti git
 
@@ -34,3 +36,12 @@ set --export BUN_INSTALL "$HOME/.bun"
 set --export PATH $BUN_INSTALL/bin $PATH
 
 # Google SQL Cloud Proxy
+
+abbr -a p pnpm
+
+# pnpm
+set -gx PNPM_HOME "/home/pierre/.local/share/pnpm"
+if not string match -q -- $PNPM_HOME $PATH
+  set -gx PATH "$PNPM_HOME" $PATH
+end
+# pnpm end
