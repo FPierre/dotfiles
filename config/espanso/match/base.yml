@@ -1,7 +1,10 @@
 # espanso match file
 # For a complete introduction, visit the official docs at: https://espanso.org/docs/
 matches:
+  #
   # -- Organization --
+  #
+  #
   #
   #
   #
@@ -87,3 +90,18 @@ matches:
     replace: "style:"
   - trigger: ":commit"
     replace: "test:"
+  - trigger: ":id"
+    replace: "{{output}}"
+    vars:
+      - name: output
+        type: shell
+        params:
+          cmd: |
+            size=20
+            chars='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'
+            id=""
+            for ((i=0; i<size; i++)); do
+              rand=$(( RANDOM % ${#chars} ))
+              id+="${chars:rand:1}"
+            done
+            echo "$id"
