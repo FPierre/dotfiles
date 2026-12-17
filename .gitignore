@@ -1,0 +1,15 @@
+# Never commit secrets
+secrets.env
+.secrets
+*.local
+config/private/
+*.tableplusconnection
+
+# macOS noise
+.DS_Store
+
+# Editor / misc
+*.swp
+
+# Work snippets (kept out of the public repo)
+common/espanso/match/work.yml

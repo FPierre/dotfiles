@@ -1,0 +1,7 @@
+# ~/.zshenv (macOS) — managed by ~/dotfiles, edit there.
+# Loaded by every zsh, including non-interactive ones (scripts, IDE tasks).
+export VOLTA_HOME="$HOME/.volta"
+export PATH="$VOLTA_HOME/bin:$PATH"
+
+# Tokens (GITHUB_TOKEN, TIPTAP_PRO_TOKEN, ...) live in ~/.secrets, never in git.
+[[ -r "$HOME/.secrets" ]] && source "$HOME/.secrets"

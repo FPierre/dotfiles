@@ -1,0 +1,93 @@
+# macOS packages. Installed by ./install.sh (brew bundle).
+# Not here on purpose:
+#   - Orca and Claude Code: installed by macos/install.sh (official installers, self-updating)
+#   - Work-managed apps (CrowdStrike Falcon, Kandji Self Service): pushed by IT
+
+# --- Taps ---
+tap "terraform-linters/tap"
+
+# --- Shell & CLI ---
+brew "starship"                       # prompt (common/starship)
+brew "zoxide"                         # `z <folder>`
+brew "zsh-autosuggestions"
+brew "zsh-completions"
+brew "nano"
+brew "jq"
+brew "gh"                             # GitHub CLI
+brew "make"
+brew "ffmpeg"
+brew "duti"                           # default apps from the CLI
+brew "dockutil"                       # Dock layout (macos/dock.sh)
+brew "mas"                            # Mac App Store apps (below)
+
+# --- Dev ---
+brew "volta"                          # Node.js toolchain
+brew "pipx"
+brew "pre-commit"
+brew "redis"
+brew "openjdk@17"
+brew "awscli"
+brew "awscli-local"
+brew "azure-cli"
+brew "circleci"
+brew "docker-credential-helper-ecr"
+brew "snyk-cli"
+brew "tfenv"                          # Terraform version manager
+cask "terraform-linters/tap/tflint"
+cask "session-manager-plugin"
+cask "1password-cli"
+cask "android-commandlinetools"
+cask "android-platform-tools"
+cask "codex"                          # OpenAI Codex CLI
+cask "font-fira-code"
+
+# --- Terminals & dev apps ---
+cask "warp"                           # default terminal (macos/config/warp)
+cask "iterm2"                         # macos/config/iterm2
+cask "orbstack"                       # Docker / Linux VMs
+cask "fork"                           # git GUI
+cask "tableplus"
+cask "beekeeper-studio"
+cask "bruno"                          # API client
+
+# --- AI ---
+cask "claude"                         # Claude desktop
+cask "chatgpt"
+
+# --- Productivity & system ---
+cask "raycast"                        # launcher (macos/config/raycast)
+cask "rectangle"                      # window snapping (macos/config/rectangle)
+cask "espanso"                        # text expander (common/espanso)
+cask "betterdisplay"                  # macos/config/betterdisplay (activate license after install)
+cask "istherenet"                     # menu bar connection status
+cask "macs-fan-control"
+cask "ntfstool"
+cask "1password"
+cask "notion"
+cask "slack"
+
+# --- Browsers ---
+cask "google-chrome"
+cask "brave-browser"
+cask "firefox"
+cask "mullvad-browser"
+
+# --- Media & docs ---
+cask "iina"
+cask "qobuz"
+cask "adobe-acrobat-reader"
+
+# --- Mac App Store (sign in to the App Store first) ---
+mas "Menu Bar Calendar", id: 1558360383
+mas "Spaced", id: 1666327168
+mas "Speediness", id: 1596706466
+mas "Color Picker", id: 1545870783
+mas "The Unarchiver", id: 425424353
+mas "Simple Comic", id: 1497435571
+mas "Keynote", id: 361285480
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
+mas "iMovie", id: 408981434
+
+# --- Other package managers ---
+uv "yt-dlp"

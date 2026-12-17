@@ -1,0 +1,84 @@
+[appearance]
+
+[appearance.themes]
+system_theme = false
+theme = { custom = { name = "Catppuccin Macchiato", path = "catppuccin_macchiato.yml" } }
+
+[appearance.vertical_tabs]
+enabled = false
+
+[appearance.text]
+notebook_font_size = 14.0
+font_size = 15.0
+ligature_rendering_enabled = true
+font_name = "Fira Code"
+
+[appearance.panes]
+should_dim_inactive_panes = true
+
+[appearance.icon]
+app_icon = "warp_one"
+
+[privacy]
+telemetry_enabled = false
+crash_reporting_enabled = false
+
+[code]
+
+[code.editor]
+show_code_review_button = true
+show_project_explorer = false
+show_global_search = false
+
+[warp_drive]
+enabled = false
+
+[agents]
+
+[agents.third_party]
+should_render_cli_agent_toolbar = true
+
+[agents.warp_agent]
+is_any_ai_enabled = false
+
+[agents.warp_agent.other]
+show_agent_notifications = false
+
+[general]
+link_tooltip = true
+show_warning_before_quitting = false
+
+[terminal]
+
+[terminal.input]
+completions_open_while_typing = true
+input_box_type_setting = "universal"
+honor_ps1 = false
+
+[accessibility]
+accessibility_verbosity = "concise"
+
+[notifications]
+
+[notifications.preferences]
+is_agent_task_completed_enabled = true
+is_long_running_enabled = true
+is_needs_attention_enabled = true
+is_password_prompt_enabled = true
+long_running_threshold = 30
+mode = "enabled"
+play_notification_sound = false
+
+[warpify]
+
+[warpify.ssh]
+ssh_extension_install_mode = "never_install"
+
+[session]
+
+[session.working_directory_config]
+advanced_mode = false
+global = { custom_dir = "~/Workspace", mode = "custom_dir" }
+new_tab = { custom_dir = "", mode = "previous_dir" }
+new_window = { custom_dir = "~/Workspace", mode = "custom_dir" }
+split_pane = { custom_dir = "", mode = "previous_dir" }

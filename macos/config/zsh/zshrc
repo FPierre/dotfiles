@@ -1,0 +1,31 @@
+# ~/.zshrc (macOS) — managed by ~/dotfiles, edit there.
+
+# Completions from Homebrew (zsh-completions)
+if type brew &>/dev/null; then
+  FPATH="$(brew --prefix)/share/zsh-completions:$FPATH"
+  autoload -Uz compinit
+  compinit
+fi
+
+eval "$(zoxide init zsh)"     # `z <folder>` to jump around
+eval "$(starship init zsh)"   # prompt
+
+export PATH="$HOME/.local/bin:$PATH"   # Claude Code, uv, etc.
+
+# pnpm store + global bins. Appended (not prepended) so Volta keeps owning
+# the pn / pnpm / pnpx / pnx shims.
+export PNPM_HOME="$HOME/Library/pnpm"
+
+if [[ -r "$HOME/.local/share/deja/init.zsh" ]]; then
+  source "$HOME/.local/share/deja/init.zsh"
+elif command -v deja &>/dev/null; then
+  eval "$(deja init zsh)"
+fi
+
+# Keep Volta first after the PATH prepends above.
+export VOLTA_HOME="${VOLTA_HOME:-$HOME/.volta}"
+export PATH="$VOLTA_HOME/bin:$PATH"
+export PATH="$PATH:$PNPM_HOME/bin"
+
+# Machine-only additions (work scripts, aliases), not tracked in git.
+[[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"

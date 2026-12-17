@@ -1,0 +1,24 @@
+# Installed by linux/install.sh (apt). One package per line, # for comments.
+alacritty
+fish
+git
+gh
+brave-browser
+code
+tableplus
+autojump
+bat
+eza
+ripgrep
+jq
+curl
+rsync
+unzip
+libatomic1
+flatpak
+fonts-firacode
+gnome-tweaks
+cosmic-store
+powertop
+preload
+vlc

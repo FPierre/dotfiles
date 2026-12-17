@@ -1,0 +1,53 @@
+# Shared git config (macOS + Linux). Machine-only settings (credential helpers,
+# email, work identity, etc.) go in ~/.gitconfig.local, included at the end.
+[user]
+	name = FPierre
+[url "git@github.com:"]
+	insteadOf = https://github.com/
+	# pnpm 12 records private git deps as https://git@github.com/...
+	insteadOf = https://git@github.com/
+	insteadOf = https://git@github.com:
+[core]
+	editor = nano
+	excludesFile = ~/.config/git/ignore
+[color]
+	ui = auto
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+	ad = add -A
+	di = diff
+	me = merge
+	fe = fetch --all -p
+[pull]
+	rebase = false
+[push]
+	default = simple
+	autoSetupRemote = true
+	followTags = true
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+[tag]
+	sort = version:refname
+[init]
+	defaultBranch = main
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+[fetch]
+	prune = true
+	pruneTags = true
+	all = true
+	uriprotocols = https
+[help]
+	autocorrect = prompt
+[transfer]
+	bundleURI = true
+[include]
+	path = ~/.gitconfig.local
