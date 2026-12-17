@@ -1,0 +1,8 @@
+# Installed by linux/install.sh from Flathub.
+ca.desrt.dconf-editor
+com.belmoussaoui.Obfuscate
+com.github.joseexposito.touche
+com.slack.Slack
+com.spotify.Client
+com.usebruno.Bruno
+com.boxy_svg.BoxySVG

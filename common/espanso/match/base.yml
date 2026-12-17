@@ -1,0 +1,53 @@
+# espanso match file
+
+# For a complete introduction, visit the official docs at: https://espanso.org/docs/
+
+# You can use this file to define the base matches (aka snippets)
+# that will be available in every application when using espanso.
+
+# Matches are substitution rules: when you type the "trigger" string
+# it gets replaced by the "replace" string.
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/espanso/espanso/dev/schemas/match.schema.json
+
+# espanso match file
+# For a complete introduction, visit the official docs at: https://espanso.org/docs/
+matches:
+  - trigger: ":pipe"
+    replace: "Option + Shift + l -> |"
+  - trigger: ":euro"
+    replace: "Option + $ -> €"
+  - trigger: ":bracket"
+    replace: "Option + Shift + ( -> ["
+  - trigger: ":object"
+    replace: "Option + ( -> {"
+  - trigger: ":tile"
+    replace: "Option + n -> ~"
+  - trigger: ":gh-release"
+    replace: "gh release create v2.3.4 --generate-notes"
+  - triggers: [":changelog", ":release"]
+    replace: "https://keepachangelog.com/en/1.0.0/"
+  - trigger: ":commit"
+    replace: "build:"
+  - trigger: ":commit"
+    replace: "chore:"
+  - trigger: ":commit"
+    replace: "ci:"
+  - trigger: ":commit"
+    replace: "docs:"
+  - trigger: ":commit"
+    replace: "feat:"
+  - trigger: ":commit"
+    replace: "fix:"
+  - trigger: ":commit"
+    replace: "perf:"
+  - trigger: ":commit"
+    replace: "refactor:"
+  - trigger: ":commit"
+    replace: "release:"
+  - trigger: ":commit"
+    replace: "revert:"
+  - trigger: ":commit"
+    replace: "style:"
+  - trigger: ":commit"
+    replace: "test:"

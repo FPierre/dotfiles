@@ -1,0 +1,9 @@
+# Global Node CLIs (installed with pnpm after fnm + Node).
+netlify-cli
+http-server
+grunt-cli
+firebase-tools
+fireway
+drizzle-kit
+create-vite
+@nestjs/cli

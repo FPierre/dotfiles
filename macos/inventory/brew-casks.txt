@@ -1,0 +1,13 @@
+1password-cli
+android-commandlinetools
+android-platform-tools
+beekeeper-studio
+bruno
+codex
+espanso
+font-fira-code
+istherenet
+iterm2
+orbstack
+session-manager-plugin
+tflint

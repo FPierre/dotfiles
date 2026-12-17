@@ -1,0 +1,16 @@
+# Completion files fetched from fish-shell's repo (share/completions/<name>.fish).
+apt-get
+apt
+flatpak
+git
+kill
+killall
+ls
+ngrok
+node
+npm
+pg_dump
+pkill
+ssh
+starship
+yarn
